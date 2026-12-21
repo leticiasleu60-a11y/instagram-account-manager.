@@ -51,7 +51,7 @@
   <script>
     const input=document.getElementById('handles'), list=document.getElementById('accounts');
     let accounts=[];
-    function normalize(raw){return raw.split(/[\\s,;]+/).map(x=>x.trim().replace(/^@+/, '').replace(/^https?:\\/\\/(www\\.)?instagram\\.com\\//i,'').replace(/\\/$/,'').toLowerCase()).filter(x=>x&&/^[a-z0-9._]{1,30}$/.test(x))}
+    function normalize(raw){return raw.split(/[\s,;]+/).map(x=>x.trim().replace(/^@+/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//i,'').replace(/\/$/,'').toLowerCase()).filter(x=>x&&/^[a-z0-9._]{1,30}$/.test(x))}
     function render(duplicates=0){
       document.getElementById('total').textContent=accounts.length;
       document.getElementById('pending').textContent=accounts.length;
